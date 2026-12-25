@@ -61,6 +61,7 @@ footer a{color:var(--muted)}
 @media(max-width:540px){.shell{width:calc(100% - 40px)}header{padding:24px 0 18px;align-items:flex-start;flex-direction:column;gap:10px}nav{gap:17px}nav a{font-size:13px}.hero{padding:35px 0 28px;gap:13px;grid-template-columns:minmax(0,1fr) 58px}.avatar{width:58px;height:58px}.hero .intro{font-size:16px;margin-top:16px}.work-list li{grid-template-columns:1fr;gap:3px;padding:10px 0}.paper-list li{grid-template-columns:42px minmax(0,1fr);gap:9px}.talk{grid-template-columns:1fr;gap:8px}.links{column-gap:13px}.hero .personal{font-size:15px}}
 @media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#1c201e;--ink:#ecede7;--muted:#aeb7aa;--line:#363f37;--accent:#a5c8ac;--soft:#282f29}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.group-heading{font-size:14px;line-height:1.5;font-weight:650;color:var(--muted);margin:15px 0 2px}.group-heading:first-of-type{margin-top:0}.presentation-title{font-size:15px;font-weight:580;line-height:1.5}.presentation-list{margin-top:12px}
 </style>
 </head>
 <body>
@@ -68,7 +69,7 @@ footer a{color:var(--muted)}
 <div class="shell">
 <header>
 <a class="brand" href="#main">Abram Abdou</a>
-<nav aria-label="Main navigation"><a href="#work">Research &amp; projects</a><a href="#publications">Publications</a><a href="#talks">Talks</a></nav>
+<nav aria-label="Main navigation"><a href="#work">Research &amp; projects</a><a href="#publications">Publications</a><a href="#talks">Talks &amp; presentations</a></nav>
 </header>
 <main id="main">
 <div class="hero">
@@ -89,17 +90,27 @@ footer a{color:var(--muted)}
 </section>
 <section id="publications">
 <h2>Publications</h2>
+<h3 class="group-heading">Journal articles</h3>
 <ul class="paper-list">
 <li><span class="year">2026</span><div><a class="paper-title" href="https://doi.org/10.1002/nbm.70303">Radiation Effects on Normal Brain in Subjects With Recurrent Glioblastoma by Spectroscopic MRI</a><p class="venue">NMR in Biomedicine · Journal article · <a href="https://pubmed.ncbi.nlm.nih.gov/42084423/">PubMed</a></p></div></li>
-<li><span class="year">2026</span><div><a class="paper-title" href="https://doi.org/10.1093/neuonc/noag189.307">Initial Report of the Pilot Trial SPECTRA-GBM: SPECTroscopic MRI and Proton Therapy with Avastin for Recurrent Glioblastoma</a><p class="venue">Neuro-Oncology · Published conference abstract</p></div></li>
 <li><span class="year">2025</span><div><a class="paper-title" href="https://doi.org/10.1002/acm2.70065">Stereotactic radiosurgery for multiple small brain metastases using gamma knife versus single-isocenter VMAT: Normal brain dose based on lesion number and size</a><p class="venue">Journal of Applied Clinical Medical Physics · Journal article · <a href="https://pubmed.ncbi.nlm.nih.gov/40108742/">PubMed</a></p></div></li>
-<li><span class="year">2025</span><div><a class="paper-title" href="https://doi.org/10.1016/j.ijrobp.2025.06.3832">Radiation Therapy Effects on Spectroscopic MRI Metabolites in Recurrent Glioblastoma</a><p class="venue">International Journal of Radiation Oncology · Biology · Physics · ASTRO 2025 · Published conference abstract</p></div></li>
+</ul>
+<h3 class="group-heading">Published conference abstracts</h3>
+<ul class="paper-list">
+<li><span class="year">2026</span><div><a class="paper-title" href="https://doi.org/10.1093/neuonc/noag189.307">Initial Report of the Pilot Trial SPECTRA-GBM: SPECTroscopic MRI and Proton Therapy with Avastin for Recurrent Glioblastoma</a><p class="venue">Neuro-Oncology · SNO 2026 · RADT-39 · Rapid oral and poster</p></div></li>
+<li><span class="year">2025</span><div><a class="paper-title" href="https://doi.org/10.1016/j.ijrobp.2025.06.3832">Radiation Therapy Effects on Spectroscopic MRI Metabolites in Recurrent Glioblastoma</a><p class="venue">International Journal of Radiation Oncology · Biology · Physics · ASTRO 2025 · Abstract 2553 · Poster</p></div></li>
 </ul>
 <p class="subtle"><a href="https://orcid.org/0009-0002-0542-6548">Research profile on ORCID</a></p>
 </section>
 <section id="talks">
-<h2>Talks</h2>
+<h2>Talks &amp; presentations</h2>
 <div class="talk"><div><h3>Seeing the Unseen: Demystifying Radiation from Rainbows to X-Rays</h3><p>TEDxUF, 2024 · A talk on radiation and some common misconceptions.</p></div><a class="watch" href="https://www.youtube.com/watch?v=LHQB-yX8tuE">Watch the talk</a></div>
+<ul class="paper-list presentation-list">
+<li><span class="year">2026</span><div><p class="presentation-title">Adaptive radiotherapy — session recap</p><p class="venue">AAPM Summer School · Talk</p></div></li>
+<li><span class="year">2026</span><div><p class="presentation-title">Radiation Induced Metabolite Changes in Recurrent Glioblastoma</p><p class="venue">FLAAPM Spring Meeting · Oral presentation</p></div></li>
+<li><span class="year">2024</span><div><p class="presentation-title">Stereotactic Radiosurgery for up to 33 Brain Metastases in a Single Session: A Comparison of Gamma Knife and Mono-isocentric Linear Accelerator Dosimetry for Simulated and Actual Patients</p><p class="venue">FLAAPM Spring Meeting · Oral presentation · Third place</p></div></li>
+<li><span class="year">2023</span><div><p class="presentation-title">A comparison of Gamma Knife and Linac for multi-lesioned patient SRS cases</p><p class="venue">FLAAPM Spring Meeting · Poster</p></div></li>
+</ul>
 </section>
 </main>
 <footer><span>Abram Abdou</span><span>Working on something cool? <a href="https://www.linkedin.com/in/abram-abdou-91b0a3240">Tell me about it.</a></span></footer>
